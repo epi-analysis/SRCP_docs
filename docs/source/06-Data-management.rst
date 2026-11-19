@@ -52,6 +52,8 @@ To request a new project, `this form <https://www.hpc.cam.ac.uk/form/srcp-resour
 8. Section 12 – Data Provider Details. Leave blank.
 9. You should then receive a confirmation email titled **SRCP Resource Request**. Ignore this and **wait** a few more minutes.
 10. Then you should get a **new ticket** from RCS support with a title like **HPCSSUP-123456 SRCP Resource Request**. Reply to this email **from your @cam.ac.uk account** with a copy of the data request form (required by Victoria Hollamby who is the Clinical School Research Governance Advisor).
+11. The SRCP team should reply within a few days confirming the project ID when the project has been set up. This can be captured on the Jira board.
+12. The project is not set up after a while then the ticket can be used to follow up with the SRCP team.
 
 A note on the nodes
 ^^^^^^^^^^^^^^^^^^^
