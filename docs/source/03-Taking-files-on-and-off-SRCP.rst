@@ -12,7 +12,11 @@ The SRCP platform enforces strict controls and full auditing of all files moved 
 - Prevent unauthorised data removal 
 - Prevent unauthorised or unsafe files entering the system 
 
-Users **cannot access their project folders directly from outside the SRCP**. All file transfers must go through a controlled triage process handled by a Data Manager. All analysis must be conducted within the SRCP. Only **summary-level (aggregate) results** may be taken out. Individual-level data can never be removed under any circumstances. To strengthen these measures further, user should take out the minimum data necessary for research (e.g. writing up final results).
+Users **cannot access their project folders directly from outside the SRCP**. All file transfers must go through a controlled triage process handled by a Data Manager.
+
+All analysis must be conducted within the SRCP. Only **minimal, finalised, summary-level (aggregate) results or final code** may be taken out. Individual-level data can never be removed under any circumstances. 
+
+Only data and code that you have permission to use can be brought into the SRCP. Individual level data cannot be brought into the SRCP. 
 
 Files are moved in and out of the SRCP **using SFTP** (SSH File Transfer Protocol) and requires an SFTP client to be set up on your local computer - see below.
 
@@ -20,27 +24,39 @@ Taking Files Off the SRCP
 -------------------------
 Requirements for files to be taken out
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Before any file is released from the SRCP, a Data Manager will review it to ensure it meets the **Disclosure Control Rules**. 
+All files taken out of the SRCP are reviewed by a Data Manager before being released 
 
-Files to be taken out must: 
+Files taken out of the SRCP must: 
 
-- Contain **summary (aggregate) results only**
-- Contain **no individual-level data**
-- Contain **no participant or sample IDs** 
-- Have clear labels/descriptions for all results 
-- Mask small counts (any count < 10 must be suppressed or masked) and prevent small counts from being derived 
-- Be limited to final results wherever possible (avoid exporting large numbers of intermediate files)
-- Excel spreadsheets - CSV format preferred
+- Contain summary (aggregate) results only. 
+- Contain no individual-level data. 
+- Contain no participant or sample IDs. 
+- Have clear labels/descriptions for all results (e.g. explanation of column names). 
+- Mask small counts (any count below 10 must be suppressed or masked) and prevent small counts from being derived. 
+- Include residual degrees of freedom alongside regression coefficients. 
+- Be limited to final results or code for writing up a paper. If further analysis is needed, this must be done within the SRCP. Wherever possible, avoid exporting large numbers of intermediate files. Repeated requests for revised results may be declined. 
+
+Additional file format requirements: 
+
+- Binary files cannot be taken out – convert the data to another format. 
+- Excel spreadsheets must be converted to CSV format. 
+- PDFs should be converted to images (e.g. .png) 
 
 .. _info-out:
 Information required for files to be taken out
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-When requesting files to be taken out, you must provide: 
+Please provide the file name and location of the files (note files in your ``/srv/home/<userid>`` folder are not accessible by Data Managers) 
 
-- The file name and location (note files in your home folder are not accessible by Data Managers) 
-- A description of what the file(s) contain(s) and how the disclosure rules are met 
-- How it was generated and if appropriate the code/environment required to load the file 
-- Why it is relevant to your research question 
+For data files to be approved, explain how the data is: 
+
+- Relevant to your research and minimal, finalised, summary-level (aggregate) results 
+- Generated, including a description of all fields, coefficients and columns in the data. Explain how any graphs and figures were created. 
+- At an aggregate level and not related to individuals 
+
+For code to be approved, explain how the the code: 
+
+- Is relevant to your research and is the final version 
+- Does not contain a machine learning model
 
 How to request files to be taken out
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -54,27 +70,35 @@ Taking Files Into the SRCP
 ----------------------------
 Requirements for files to be taken in
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-All files taken into the SRCP are reviewed before being moved into your project folder. This ensures: 
+All files taken into the SRCP are reviewed by a Data Manager before being moved into your project folder. 
 
-- Participant data remains protected 
-- Research policy compliance 
-- No malicious software is introduced 
+Files taken into the SRCP must: 
+
+- Be relevant to your research. 
+- Be authorised for use in your research question (if not publicly available). 
+- Contain aggregate-level data only and not relate to individuals. 
+
+Additional file format requirements: 
+
+- Binary files cannot be brought in – convert the data to another format. 
+- Excel spreadsheets must be converted to CSV format. 
+- PDFs should be converted to images (e.g. .png) 
 
 .. _info-in:
 Information required for files to be taken in
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-For data files to be approved, explain how the following requirements are met: 
+Please provide the file name and location of the files. 
 
-- The data must be relevant to your research 
-- The data must be approved for use in your research question (if not publicly available)
-- If a particular software environment is needed to open the file, this must be provided
+For data files to be approved, explain how the data is: 
+
+- Relevant to your research 
+- Approved for use in your research question (if not publicly available) 
+- At an aggregate level and not relate to individuals 
 
 For code to be approved, explain how the following requirements are met: 
 
 - The code must be relevant to your research 
-- The source must be reputable 
-- It must not contain malware
-- Excel spreadsheets - CSV format preferred
+- The source must be reputable
 
 How to request files to be taken in
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
